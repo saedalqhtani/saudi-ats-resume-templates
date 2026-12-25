@@ -58,10 +58,10 @@ Languages / اللغات
 
 ## Full kit: DOCX templates, application tracker, and LinkedIn playbook ($9)
 
-The free Markdown starter is enough to draft a clean ATS CV. The paid **Masar ATS Kit** adds editable DOCX templates for the Saudi market (English, Arabic RTL, and fresh-graduate / career-switch), a job-application tracker, and an interview and LinkedIn playbook, with instant download after PayPal checkout.
+The free Markdown starter is enough to draft a clean ATS CV. The paid **Masar ATS Kit** adds editable DOCX templates (English, Arabic RTL, and fresh-graduate / career-switch), a job-application tracker, and an interview and LinkedIn playbook, with instant download after Gumroad checkout.
 
-- **الحقيبة الكاملة (العربية — $9):** https://masar-ats-kit.pages.dev/
-- **Full kit (English — $9):** https://masar-ats-kit.pages.dev/en/
+- **Full kit (English — $9):** https://saeedalqhtani.gumroad.com/l/saudi-ats-kit-2027?utm_source=github&utm_medium=readme
+- **الحقيبة الكاملة (العربية — $9):** https://saeedalqhtani.gumroad.com/l/saudi-ats-kit-2027?utm_source=github&utm_medium=readme
 - **Free checklist on the site (Arabic):** https://masar-ats-kit.pages.dev/free-ats-checklist
 - **Free checklist on the site (English):** https://masar-ats-kit.pages.dev/en/free-ats-checklist
 
